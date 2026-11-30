@@ -6,6 +6,24 @@
     <description>BarBar 的更新源</description>
     <language>zh-CN</language>
     <item>
+      <title>0.1.16</title>
+      <pubDate>Mon, 30 Nov 2026 13:20:06 +0800</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.1.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <meta charset="utf-8">
+        <p>新增电池、Wi-Fi、蓝牙等系统图标隐藏支持，修复刚授权与菜单栏溢出时的图标漏扫及刘海屏误标问题。</p>
+        <p>新增与改进</p>
+        <p>· 支持将电池、Wi-Fi、蓝牙、声音、屏幕镜像、显示器、键盘亮度等系统内置图标拖入「隐藏」或「永久隐藏」分组（默认保持常显；台式 Mac 自动隐藏电池项）。</p>
+        <p>· 全面升级「设置 → 关于 → 导出诊断信息」排障报告，新增一键「复制」按钮、自动健康检查、屏幕与刘海布局以及运行事件日志。</p>
+        <p>修复</p>
+        <p>· 修复菜单栏空间不足溢出或刚授予辅助功能权限时部分应用图标未能完整扫描显示的问题。</p>
+        <p>· 修复刘海屏机型在展开较多图标后，排在刘海左侧的隐藏图标被误标为「藏不掉」的问题。</p>
+      ]]></description>
+      <enclosure url="https://github.com/imbbbbb/BarBar-support/releases/download/v0.1.16/BarBar-0.1.16.dmg" type="application/octet-stream" sparkle:edSignature="Z1/HVzJED3qp745d4dBLSUs5X7y5KvvEJyNQleEZvJg22549n5drw1NDeNXIlVwLuCMTUnHnPxjxnoAi+yW6Ag==" length="2083724"/>
+    </item>
+    <item>
       <title>0.1.15</title>
       <pubDate>Sat, 28 Nov 2026 16:41:26 +0800</pubDate>
       <sparkle:version>16</sparkle:version>
