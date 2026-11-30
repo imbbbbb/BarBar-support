@@ -65,7 +65,7 @@ xattr -dr com.apple.quarantine /Applications/BarBar.app
 - **Lost BarBar's icon?** Press <kbd>⌥</kbd><kbd>⌘</kbd><kbd>B</kbd> to bring it right back and open Settings. To rearrange visible icons on the menu bar, hold <kbd>⌘</kbd> and drag them directly (avoid dropping outside the menu bar).
 - **Notification Center won't open when clicking the clock?** While the **Hidden** group contains icons, the macOS visibility mechanism temporarily disables Notification Center. Using only **Always visible** and **Always hidden** avoids this ([#4](https://github.com/imbbbbb/BarBar-support/issues/4)).
 - **An app's icon disappears even though it's set to Always visible?** Make sure that app is installed inside `/Applications`. macOS automatically hides menu bar items belonging to apps launched from other folders while hiding is active.
-- **What about system icons?** Input Sources, Spotlight, and Siri can be grouped directly in BarBar. Core items like Clock, Wi-Fi, and Control Center can be toggled in **System Settings → Menu Bar**.
+- **What about system icons?** Battery, Wi-Fi, Bluetooth, Sound, Screen Mirroring, Display, Keyboard Brightness, Input Sources, Spotlight, and Siri can all be grouped directly in BarBar. Unlisted items like Clock, Control Center, and Time Machine can be toggled in **System Settings → Menu Bar**.
 - **Apps with multiple menu bar icons?** macOS controls visibility per app, so multiple icons from the same app hide and show together.
 
 ## Feedback & About
