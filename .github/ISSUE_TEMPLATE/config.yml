@@ -6,3 +6,6 @@ contact_links:
   - name: 安装说明 / Installation Guide
     url: https://github.com/imbbbbb/BarBar-support#install
     about: "正确的安装位置、首次右键打开与权限说明 / Installing into Applications, first-launch approval and permissions"
+  - name: 安全漏洞私密报告 / Report a Security Vulnerability
+    url: https://github.com/imbbbbb/BarBar-support/security/advisories/new
+    about: "请勿在公开 Issue 中披露安全问题，点此私密提交 / Please report security vulnerabilities privately here"

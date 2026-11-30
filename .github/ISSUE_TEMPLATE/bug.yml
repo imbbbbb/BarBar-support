@@ -17,7 +17,7 @@ body:
     attributes:
       label: BarBar 版本 / BarBar version
       description: 「设置 → 关于」顶部显示的版本号 / Shown at the top of Settings → About
-      placeholder: "0.1.15"
+      placeholder: "0.1.17"
     validations:
       required: true
 

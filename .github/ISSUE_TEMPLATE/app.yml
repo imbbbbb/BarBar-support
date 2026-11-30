@@ -1,7 +1,7 @@
 name: 应用兼容 / App compatibility
 description: 某款软件图标藏不住、莫名消失，或在面板里左键/右键打不开菜单 / A specific app's icon won't hide, disappears, or won't open from the panel
 title: "[兼容] "
-labels: ["bug"]
+labels: ["compatibility"]
 body:
   - type: markdown
     attributes:
