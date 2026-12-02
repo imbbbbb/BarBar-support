@@ -6,6 +6,21 @@
     <description>BarBar 的更新源</description>
     <language>zh-CN</language>
     <item>
+      <title>0.1.19</title>
+      <pubDate>Thu, 03 Dec 2026 00:23:21 +0800</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.1.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <meta charset="utf-8">
+        <p>修复刘海屏机型上右键菜单顶部偶发折叠与弹跳的问题。</p>
+        <p>改进与修复</p>
+        <p>· 修复在带刘海的 Mac 屏幕上右键 BarBar 菜单栏图标时，菜单顶部偶发出现向上滚动箭头（⌃）并跳动一下才展开完整菜单的问题。</p>
+        <p>· 右键菜单改为通过系统状态项原生通道弹出，自动贴合不同屏幕的真实菜单栏底边，点亮图标原生选中态并同步菜单栏明暗外观，关闭菜单后不再误触发悬停展开。</p>
+      ]]></description>
+      <enclosure url="https://github.com/imbbbbb/BarBar-support/releases/download/v0.1.19/BarBar-0.1.19.dmg" type="application/octet-stream" sparkle:edSignature="TQ4NQYy9ZskKhu4ZSWBC+rznGwEahFeX7mPCgNe6tZJ1Nu2M54nfvTi3wymESIi6cvnI4OMIicP5hY0Tca5kAw==" length="2120067"/>
+    </item>
+    <item>
       <title>0.1.18</title>
       <pubDate>Wed, 02 Dec 2026 19:26:50 +0800</pubDate>
       <sparkle:version>19</sparkle:version>
