@@ -1,6 +1,6 @@
 # BarBar Privacy Policy
 
-Last updated: 2026-11-28
+Last updated: 2026-12-02
 
 [简体中文](PRIVACY.md) · [繁體中文](PRIVACY.zh-Hant.md) · **English**
 
@@ -38,20 +38,19 @@ Without this permission, BarBar's icon list is empty.
 
 ### Screen Recording
 
-Used to **show what the menu bar looks like right now**.
+Optional — used only to **show how icons look on the live menu bar in Settings**.
 
-The menu bar preview in Settings, and the few items that have no application icon
-of their own (the input menu, for example), need to show how they actually look on
-the menu bar. Only the system knows that and there is no original artwork to fetch,
-so the only option is to capture that small rectangle of the menu bar once.
-Everywhere else BarBar uses each app's own application icon, no capture needed.
+When you open Settings, the top preview bar can capture that narrow strip of the menu
+bar once so each icon appears in its live monochrome menu bar glyph. Background hiding,
+the drop-down panel, built-in system items (Wi-Fi, Battery, Input Menu, etc.), and
+detecting items that refuse to hide do not use Screen Recording at all.
 
-BarBar captures exactly those few dozen by few dozen points of the menu bar. It does
-not capture windows, does not record the screen, does not save anything. Captured
-bitmaps live in memory only and vanish when the process quits; nothing is written to
-disk.
+BarBar captures only those few dozen by few dozen points of the menu bar. It does not
+capture windows, does not record the screen, does not save anything. Captured bitmaps
+live in memory only and vanish when the process quits; nothing is written to disk.
 
-Without this permission, the preview in Settings falls back to each app's application icon; everything else works.
+Without this permission, the preview in Settings displays each app's or system item's
+standard icon instead; every other feature works identically.
 
 ### Hiding icons needs no permission at all
 
