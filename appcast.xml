@@ -6,6 +6,24 @@
     <description>BarBar 的更新源</description>
     <language>zh-CN</language>
     <item>
+      <title>0.1.18</title>
+      <pubDate>Wed, 02 Dec 2026 19:26:50 +0800</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.1.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <meta charset="utf-8">
+        <p>统一系统内置图标外观，升级免录屏在屏检测与菜单栏溢出自动找回。</p>
+        <p>改进与修复</p>
+        <p>· 统一 Wi-Fi、电池、蓝牙、显示器、键盘亮度、声音、屏幕镜像与输入法的图标样式，采用 macOS 原装立体圆角图标，在设置页与下拉面板中与其他应用保持一致。</p>
+        <p>· 「藏不掉」图标识别改为直接读取系统菜单栏实时渲染状态，不再需要屏幕录制权限，已开启屏幕录制权限时收起图标也不再触发右上角录屏指示灯。</p>
+        <p>· 大幅提速设置页顶部的菜单栏实时预览，并校准系统图标与应用图标的左右顺序。</p>
+        <p>· 当菜单栏空间不足、BarBar 自身的控制图标被系统折叠进「«」溢出区时，按全局快捷键（默认 ⌥⌘B）可自动展开溢出区并找回图标。</p>
+        <p>· 同步更新隐私政策中关于可选屏幕录制权限仅用于设置页预览的说明。</p>
+      ]]></description>
+      <enclosure url="https://github.com/imbbbbb/BarBar-support/releases/download/v0.1.18/BarBar-0.1.18.dmg" type="application/octet-stream" sparkle:edSignature="X9GIHYxML9k17CLbJFZa6VMrUQy8Bu3n/49QHbLJIYKOKgwdyrn15xTS0nEOB7NfChGJ0cHnDdbtCoRQDW/mBA==" length="2119463"/>
+    </item>
+    <item>
       <title>0.1.17</title>
       <pubDate>Mon, 30 Nov 2026 14:26:13 +0800</pubDate>
       <sparkle:version>18</sparkle:version>
