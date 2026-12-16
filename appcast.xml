@@ -6,6 +6,22 @@
     <description>BarBar 的更新源</description>
     <language>zh-CN</language>
     <item>
+      <title>0.1.20</title>
+      <pubDate>Wed, 16 Dec 2026 10:08:31 +0800</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>0.1.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <meta charset="utf-8">
+        <p>新增 macOS 27.3「系统与 App 保护覆盖」菜单栏图标隐藏支持。</p>
+        <p>新功能与改进</p>
+        <p>· 支持在 macOS 27.3 及以上版本管理「系统与 App 保护覆盖」（AXVisualSupportAgent）图标：默认归入常显，可自由拖入「隐藏」或「永久隐藏」，并在锁屏解锁与系统重建后自动维持隐藏；拖回常显或恢复默认设置时完整还原。</p>
+        <p>· 在「设置 → 通用 → 图标」新增「关闭保护覆盖实时活动」开关，可将蓝色药丸降级为可隐藏的菜单栏图标（全局生效需重新登录）。</p>
+        <p>· 仅在隐藏该系统图标时按需引导授予「完全磁盘访问权限」，并在诊断信息中同步记录权限与运行状态。</p>
+      ]]></description>
+      <enclosure url="https://github.com/imbbbbb/BarBar-support/releases/download/v0.1.20/BarBar-0.1.20.dmg" type="application/octet-stream" sparkle:edSignature="TIs0bHaj6N+H3mi1k1AdVsV5+niDnzIdML32TCtj5w5R9RihyRp6Qjq7iNGKVH7GPV6thAjDPMNsEqG/JnslDw==" length="2160159"/>
+    </item>
+    <item>
       <title>0.1.19</title>
       <pubDate>Thu, 03 Dec 2026 00:23:21 +0800</pubDate>
       <sparkle:version>20</sparkle:version>
