@@ -6,6 +6,22 @@
     <description>BarBar 的更新源</description>
     <language>zh-CN</language>
     <item>
+      <title>0.1.21</title>
+      <pubDate>Fri, 18 Dec 2026 14:56:11 +0800</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>0.1.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <meta charset="utf-8">
+        <p>修复在 macOS 27.0 至 27.2.1 系统上无法打开 BarBar 的兼容性问题。</p>
+        <p>修复与改进</p>
+        <p>· 修复 0.1.20 版本因编译未显式指定最低系统目标（导致可执行文件最低要求升至 macOS 27.3）而在 macOS 27.2.1 及以下版本提示「此版本不能与此版本的 macOS 配合使用」的问题，现已锁定编译目标为 macOS 27.0。</p>
+        <p>· 构建与发版流程新增 Mach-O 最低系统版本自动校验，防止后续版本再次出现系统版本门槛漂移。</p>
+        <p>· 若你的设备停留在 macOS 27.0–27.2.1 且此前已更新至 0.1.20 导致无法启动，请直接下载本版本 DMG 并拖入「应用程序」覆盖即可恢复，原有分组配置与权限授权均会自动保留。</p>
+      ]]></description>
+      <enclosure url="https://github.com/imbbbbb/BarBar-support/releases/download/v0.1.21/BarBar-0.1.21.dmg" type="application/octet-stream" sparkle:edSignature="7p2mMdHhdPHzvAajKmGiy7Kvy7HCa8cVuFcZMLr1xQCgGzTMWyJ+8lU8/QXvi2LKX5bCpuVF7Dbdyh3X2XlMDg==" length="2157477"/>
+    </item>
+    <item>
       <title>0.1.20</title>
       <pubDate>Wed, 16 Dec 2026 10:08:31 +0800</pubDate>
       <sparkle:version>21</sparkle:version>
