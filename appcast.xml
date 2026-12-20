@@ -6,6 +6,22 @@
     <description>BarBar 的更新源</description>
     <language>zh-CN</language>
     <item>
+      <title>0.1.23</title>
+      <pubDate>Sun, 20 Dec 2026 15:27:10 +0800</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>0.1.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <meta charset="utf-8">
+        <p>新增 macOS 27.4+ 兼容隐藏引擎，应对系统限制原生菜单栏可见性断言的变化。</p>
+        <p>新功能与改进</p>
+        <p>· 新增 macOS 27.4+ 拒绝熔断与自动降级引擎：当系统返回 VisibilityRestrictionError 永久拦截原生可见性断言时，立即停止无效重试并自动切换至控制中心兼容隐藏引擎，批量管理第三方应用菜单栏图标的收起、展开、临时点击与退出无损还原。</p>
+        <p>· 按需单目录精准授权：兼容模式下直接通过应用内单目录授权即可读写控制中心菜单栏配置，无需完全磁盘访问权限；设置页与诊断信息同步展示当前隐藏引擎与系统原生图标边界说明。</p>
+        <p>· macOS 27.0–27.3 用户完全保持既有原生可见性断言引擎，瞬时展开与系统内置图标隐藏体验零变化。</p>
+      ]]></description>
+      <enclosure url="https://github.com/imbbbbb/BarBar-support/releases/download/v0.1.23/BarBar-0.1.23.dmg" type="application/octet-stream" sparkle:edSignature="VRuHwJS8V3E2k05/SJ/fFldwk84tAz27h2aE40B1KfNG8qZ9SwdO8mCFJg1bJQUlyeLLJ0OdDC9++/GIZzGVDw==" length="2201485"/>
+    </item>
+    <item>
       <title>0.1.22</title>
       <pubDate>Sun, 20 Dec 2026 15:21:08 +0800</pubDate>
       <sparkle:version>23</sparkle:version>
