@@ -6,6 +6,22 @@
     <description>BarBar 的更新源</description>
     <language>zh-CN</language>
     <item>
+      <title>0.1.22</title>
+      <pubDate>Sun, 20 Dec 2026 15:21:08 +0800</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>0.1.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <meta charset="utf-8">
+        <p>macOS 27.3+「系统与 App 保护覆盖」隐藏全面免除完全磁盘访问权限，蓝色实时活动药丸改用原生接口即时生效。</p>
+        <p>新功能与改进</p>
+        <p>· 免除完全磁盘访问权限：隐藏 macOS 27.3+「系统与 App 保护覆盖」菜单栏图标改为应用内单目录精准授权（Security-Scoped Bookmark），点击即可直接授予控制中心菜单栏配置目录权限，已授过完全磁盘访问权限的用户保持无感兼容。</p>
+        <p>· 蓝色药丸即时隐藏与无损还原：「关闭保护覆盖实时活动」改用系统原生接口写入并经独立进程核验落盘，无需重新登录即刻生效，不再改动系统实时活动全局授权；关闭开关或恢复默认设置时按原始快照精准还原，不误伤你在系统设置中原有配置。</p>
+        <p>· 加固唤醒与登录场景稳定性：同步维护双作用域图标偏好，延长控制中心状态跳变窗口并在写入后结合实时在屏树闭环验收，遇到并发延迟时自动退避补试，减少登录或睡眠唤醒后图标偶发残留。</p>
+      ]]></description>
+      <enclosure url="https://github.com/imbbbbb/BarBar-support/releases/download/v0.1.22/BarBar-0.1.22.dmg" type="application/octet-stream" sparkle:edSignature="XOSB4Ut2NCtQs4P4SjXooQc3r8CanY2xrGY9dQx9qECO79OYJjC+oRnnfJsGpUT7Qu+x7Y3Maev1LnEXCZ8xAg==" length="2178621"/>
+    </item>
+    <item>
       <title>0.1.21</title>
       <pubDate>Fri, 18 Dec 2026 14:56:11 +0800</pubDate>
       <sparkle:version>22</sparkle:version>
