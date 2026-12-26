@@ -6,6 +6,25 @@
     <description>BarBar 的更新源</description>
     <language>zh-CN</language>
     <item>
+      <title>0.2.0</title>
+      <pubDate>Sat, 26 Dec 2026 16:06:59 +0800</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <meta charset="utf-8">
+        <p>新增下方面板即打即搜与键盘导航、单图标全局快捷键、多场景自动切换、条件常显、菜单栏间距调节与本地 JSON 配置备份，并全面精简界面文案。</p>
+        <p>新功能与改进</p>
+        <p>· 面板即打即搜与键盘导航：展开下方面板后可直接打字跨组搜索（支持应用名称、中文全拼、拼音首字母与 Bundle ID 匹配）；支持方向键选择、回车打开、⇧回车打开右键菜单，Esc 清空或关闭。</p>
+        <p>· 单图标独立快捷键：新增「快捷键」设置页，支持为任意菜单栏图标绑定独立全局热键直弹菜单，自动检测组合冲突。</p>
+        <p>· 多场景自动切换：支持创建多套「常显 / 隐藏」分组场景，可按外接显示器（含笔记本盒盖模式）、电源状态、每日时间段或指定应用运行状态自动切换，亦可从状态项右键菜单手动切换。</p>
+        <p>· 条件触发临时常显：支持在低电量或使用电池时自动露出电池、断网时自动露出 Wi-Fi，以及在指定应用运行或位于前台时临时露出对应隐藏组图标。</p>
+        <p>· 布局、交互与配置备份：支持调节全局菜单栏图标间距（默认 / 适中 / 紧凑 / 极紧凑）、开启面板应用名称标签、将「自动收起」扩展至下方面板（悬停唤出移开后自动收合）、设置页图标卡片右键快速移组、新装隐藏应用首次启动 5 秒露面过渡，以及全量配置本地 JSON 导入与导出。</p>
+        <p>· 界面文案精简：全面清理菜单与设置页的冗余解释性文字，统一单行对齐版式。</p>
+      ]]></description>
+      <enclosure url="https://github.com/imbbbbb/BarBar-support/releases/download/v0.2.0/BarBar-0.2.0.dmg" type="application/octet-stream" sparkle:edSignature="RC1V0bQbTWzoCizLIi4URK3tUXlexCYJgymT6asf8I8pUEOSF0OATqnOvA60RovZpEsegYhuEvR5xJj7BxuQAg==" length="2463944"/>
+    </item>
+    <item>
       <title>0.1.23</title>
       <pubDate>Sun, 20 Dec 2026 15:27:10 +0800</pubDate>
       <sparkle:version>24</sparkle:version>
