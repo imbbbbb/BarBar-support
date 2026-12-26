@@ -28,18 +28,23 @@ Menu bar icons pile up fast until the one you actually need gets pushed out of s
 
 Open Settings and drag each app into one of three groups:
 
-- **Always visible** — stays on the menu bar.
+- **Visible** — stays on the menu bar.
 - **Hidden** — tucked away until you reveal it.
-- **Always hidden** — completely removed from the menu bar (drag it back and restart that app to restore).
+- **Always Hidden** — completely removed from the menu bar (drag it back and restart that app to restore).
 
-**2. Reveal your way**
+**2. Reveal & search**
 
-Click BarBar's icon, turn on **Hover to reveal**, or press the global shortcut (default <kbd>⌥</kbd><kbd>⌘</kbd><kbd>B</kbd>). Choose between two reveal styles:
+Click BarBar's icon, turn on **Hover to reveal**, or press the global shortcut (default <kbd>⌥</kbd><kbd>⌘</kbd><kbd>B</kbd>). Both reveal styles support optional auto-collapse:
 
-- **In a panel below** — a native glass panel drops beneath the menu bar with full support for left-click, right-click menus, and direct drag-to-reorder.
-- **In the menu bar** — icons expand right along the menu bar itself, with optional auto-collapse once your pointer leaves.
+- **Panel** — a native glass panel drops beneath the menu bar with left-click, right-click menus, drag-to-reorder, and optional app labels. Just start typing while open to search across all icons; use arrow keys to select, <kbd>↩</kbd> to open, and <kbd>⇧</kbd><kbd>↩</kbd> for the secondary menu.
+- **Menu Bar** — icons expand right along the menu bar itself.
 
-Pick from 4 control icon styles (Chevron, Bar, Dot, Ellipsis). BarBar never captures your screen in the background and collects zero data — see the [Privacy Policy](PRIVACY.en.md).
+**3. Icon shortcuts, profiles & conditional reveal**
+
+- **Icon shortcuts** — bind dedicated global hotkeys to open any menu bar icon's menu directly.
+- **Profiles** — switch layouts automatically based on external displays (including clamshell mode), power source, time windows, or running apps (e.g. screen sharing / meetings).
+- **Conditional reveal** — temporarily show Battery on low power, Wi-Fi when offline, or specific hidden icons while chosen apps are active or running.
+- **Spacing & backup** — adjust global menu bar icon spacing, pick from 4 control icon styles (Chevron, Bar, Dot, Ellipsis), and export/import all settings as a local JSON file. BarBar never captures your screen in the background and collects zero data — see the [Privacy Policy](PRIVACY.en.md).
 
 ## Installation
 

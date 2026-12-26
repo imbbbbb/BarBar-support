@@ -10,7 +10,7 @@ body:
         The maintainer may not have that app installed — your **diagnostics** output is essential to investigate.
 
         **获取方法 / How to get diagnostics：**
-        打开「BarBar 设置 → 关于 → 出了问题 → 导出诊断信息」，打开保存的 `.txt` 文件，全选复制贴到最下面一栏。
+        打开「BarBar 设置 → 关于 → 故障排查 → 导出诊断信息」，打开保存的 `.txt` 文件，全选复制贴到最下面一栏。
         Open **BarBar Settings → About → Export diagnostics**, open the saved `.txt` file, and paste its full contents into the bottom field.
 
         诊断信息只含版本号、权限状态和菜单栏应用的 bundle identifier，不含窗口标题、截图或带用户名的路径，贴之前可以自己看一眼。
