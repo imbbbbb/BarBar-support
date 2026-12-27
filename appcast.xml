@@ -6,6 +6,22 @@
     <description>BarBar 的更新源</description>
     <language>zh-CN</language>
     <item>
+      <title>0.2.1</title>
+      <pubDate>Sun, 27 Dec 2026 13:02:27 +0800</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <meta charset="utf-8">
+        <p>优化关于页检查更新时间显示粒度，收敛后台进程探查与诊断报告健康检查噪音。</p>
+        <p>改进与修复</p>
+        <p>· 检查更新时间改按分时显示：「设置 → 关于」中的上次检查时间改为「刚刚 / 分钟 / 小时 / 天」整档显示，消除开启设置窗口期间秒数实时跳动的问题。</p>
+        <p>· 减少后台更新进程无效探查：扫描与新应用探查过滤 Sparkle 更新辅助进程及非 .app 服务捆绑包，避免其他软件后台检查更新时触发多余的可见性断言往返。</p>
+        <p>· 修正诊断报告假阳性告警：「系统与 App 保护覆盖」已由控制中心隐藏时，健康检查不再将其占位记录误报为无坐标或溢出异常。</p>
+      ]]></description>
+      <enclosure url="https://github.com/imbbbbb/BarBar-support/releases/download/v0.2.1/BarBar-0.2.1.dmg" type="application/octet-stream" sparkle:edSignature="IfTTXc+9JXgprKp4ACP1YDTmlau9ZPoRK/cLQkdaBh6uM9iAslbBWqGSBEA0d3HUCisY+NKVhdYN4FOUZWGUBw==" length="2463741"/>
+    </item>
+    <item>
       <title>0.2.0</title>
       <pubDate>Sat, 26 Dec 2026 16:06:59 +0800</pubDate>
       <sparkle:version>25</sparkle:version>
