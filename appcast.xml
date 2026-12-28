@@ -6,6 +6,22 @@
     <description>BarBar 的更新源</description>
     <language>zh-CN</language>
     <item>
+      <title>0.2.2</title>
+      <pubDate>Mon, 28 Dec 2026 08:14:27 +0800</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <meta charset="utf-8">
+        <p>修复部分 Mac Catalyst 应用及后台菜单栏助手（如 Quantumult X）在开启 BarBar 后被误隐藏且不在任何分组的问题。</p>
+        <p>修复与改进</p>
+        <p>· 补录 MenuBarAgent 在屏状态项：扫描时自动收录已在系统菜单栏渲染、但自身不暴露 AXExtrasMenuBar 或由受限后台进程绘制的第三方应用，同步补齐图标裁剪坐标。</p>
+        <p>· 扩展临时白名单探查范围：新启动应用与手动刷新探查额外覆盖 /Applications 下的第三方后台 .app 助手与 iOS 包装应用，同时保持周期 AX 扫描过滤不变、不增加额外超时噪音。</p>
+        <p>· 保护无 AXExtrasMenuBar 项的隐藏稳定态：仅由 MenuBarAgent 发现的应用在被收起隐藏期间不再误判为图标已消失，避免撤销断言引发的菜单栏闪烁。</p>
+      ]]></description>
+      <enclosure url="https://github.com/imbbbbb/BarBar-support/releases/download/v0.2.2/BarBar-0.2.2.dmg" type="application/octet-stream" sparkle:edSignature="qaeu0sDB5n3RZeyXixAqGuVhdZWcEVUgfJTAHHkG+wvS+3e9zhNw0/qeR5NA81tSF2QgSZ9+g1hgAPP/0nhaCw==" length="2466263"/>
+    </item>
+    <item>
       <title>0.2.1</title>
       <pubDate>Sun, 27 Dec 2026 13:02:27 +0800</pubDate>
       <sparkle:version>26</sparkle:version>
