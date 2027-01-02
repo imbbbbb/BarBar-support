@@ -6,6 +6,27 @@
     <description>BarBar 的更新源</description>
     <language>zh-CN</language>
     <item>
+      <title>0.3.0</title>
+      <pubDate>Sat, 02 Jan 2027 12:11:28 +0800</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <meta charset="utf-8">
+        <p>新增自动化接口、专注模式联动、菜单深度搜索、刘海屏智能避让与隐私硬件场景，并全面优化能耗、数据安全与交互体验。</p>
+        <p>新增功能</p>
+        <p>· 自动化接口与专注模式联动：注册 barbar:// URL Scheme（支持 toggle / expand / collapse / search / open / reveal / profile / settings），内置快捷指令 App Intents 与系统「专注模式过滤条件」。</p>
+        <p>· 菜单深度搜索：面板展开时异步索引常用第三方应用常驻菜单，在搜索框按名称或拼音直达并原地触发具体菜单项。</p>
+        <p>· 刘海屏智能避让与使用频率统计：刘海右侧空间不足时按使用冷热临时将冷门常显图标挪入面板（空间富余自动放回）；支持面板「最近使用置顶」与 30 天未用常显图标整理建议。</p>
+        <p>· 隐私硬件场景与更多交互：支持摄像头或麦克风开启时自动切换场景、隐藏图标右键「临时常显（30 分钟 / 直到退出 / 直到下次登录）」、菜单栏滚轮/触控板手势展开收起、直达搜索全局快捷键，以及新装应用「在面板中询问」模式。</p>
+        <p>稳定性、能耗与体验优化</p>
+        <p>· 显著降低后台能耗：周期扫描默认走 MenuBarAgent 轻量签名探针（约 2ms，不唤醒其他应用），锁屏/息屏自动暂停；按需持有系统防休眠令牌；设置窗口最小化或被遮挡时暂停轮询；图标缓存释放菜单栏原图引用。</p>
+        <p>· 强化配置安全与可靠性：持久化模型与配置备份支持向前兼容与两步版本校验，导入前提供差异确认与自动备份；修复断言激活失败闪烁、永久隐藏重复写键覆盖及自动隐藏菜单栏误判溢出等问题。</p>
+        <p>· 隐私与可访问性改进：诊断报告统一英文格式、移除无关后台进程清单并全量脱敏路径/用户名/主机名；禁用单 ⌘ 系统保留热键（如 ⌘C/⌘V/⌘Q）并支持应用内查重；自动更新支持温和提醒不抢焦点；补齐状态栏与面板 VoiceOver 标签。</p>
+      ]]></description>
+      <enclosure url="https://github.com/imbbbbb/BarBar-support/releases/download/v0.3.0/BarBar-0.3.0.dmg" type="application/octet-stream" sparkle:edSignature="QbE0x4lJEP5mjfayN/piQAKyoszyT0Y/UO3wHbZkJ7rZ9/x0VbJ8Wsk41Zlut8GytrYzLFheKtdXIOt0rODXDQ==" length="2644393"/>
+    </item>
+    <item>
       <title>0.2.2</title>
       <pubDate>Mon, 28 Dec 2026 08:14:27 +0800</pubDate>
       <sparkle:version>27</sparkle:version>
